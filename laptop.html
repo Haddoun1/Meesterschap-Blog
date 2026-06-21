@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naoufal's Laptop</title>
+    <link rel="stylesheet" href="stylesheets/laptop.css">
+    <script src="/scripts/laptop.js" defer></script>
+</head>
+
+<body>
+    <main class="laptop-desktop">
+        <button class="laptop-folder" onclick="document.getElementById('kilian').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Kilian Valkhof</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('peterpaulkoch').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Peter Paul Koch</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('nilsbinder').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Nils Binder</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('sannethooft').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Sanne 't Hooft</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('robbertenyolijn').show()"
+            aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Robbert Broersma + Yolijn van der Kolk</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('rosa').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Rosa</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('johannhuijkman').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Johann Huijkman</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('webpt1').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>The Web You Want pt.1</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('hansdezwart').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Hans de Zwart</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('q42').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Q42</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('voorhoede').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>De Voorhoede</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('webpt2').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>The Web You Want pt.2</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('sprint0').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Sprint 0</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('bt').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Browser Tech</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('css').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>CSS to the Rescue</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('hackathon').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Hackathon</span>
+        </button>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('hcd').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Human Centered Design</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('api').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>API</span>
+        </button>
+        <button class="laptop-folder" onclick="document.getElementById('meesterproef').show()" aria-haspopup="dialog">
+            <span class="laptop-icon" aria-hidden="true">📁</span>
+            <span>Meesterproef</span>
+        </button>
+    </main>
+
+    <footer class="laptop-footer">
+        <a href="index.html" aria-label="Terug naar startpagina">
+            <button class="back-button" type="button">🪟</button>
+        </a>
+        <time class="time" id="clock"></time>
+    </footer>
+
+    <!-- Kilian Valkhof -->
+    <dialog id="kilian" aria-labelledby="kilian-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="kilian-title">Kilian Valkhof</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Kilian Valkhof</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Tijdens de presentatie van Killian Valkhof stond centraal dat HTML en CSS tegenwoordig veel meer
+                mogelijkheden bieden dan veel ontwikkelaars beseffen. Hij benadrukte dat er regelmatig naar JavaScript
+                wordt gegrepen voor problemen die ook direct met HTML of CSS opgelost kunnen worden. Omdat HTML en CSS
+                declaratieve talen zijn, beschrijf je het gewenste resultaat in plaats van iedere stap van het proces.
+                Daarom pleitte hij voor het principe van de minst complexe technologie gebruiken: eenvoudigere
+                oplossingen zijn vaak efficiënter, beter toegankelijk en eenvoudiger te beheren op de lange termijn.</p>
+
+            <p>Tijdens zijn verhaal maakte hij duidelijk dat verschillende aannames over webontwikkeling niet meer
+                actueel zijn. Een voorbeeld hiervan is het vormgeven van formulieren. Waar dit vroeger beperkt mogelijk
+                was, bieden moderne CSS-technieken veel meer controle. Met appearance: none; kan een ontwikkelaar
+                bijvoorbeeld de standaard browserstijl uitschakelen en zelf bepalen hoe een formulieronderdeel
+                eruitziet.</p>
+
+            <p>Daarnaast besprak hij verschillende moderne CSS-functionaliteiten die voorheen vaak met JavaScript werden
+                gerealiseerd. Zo kan vloeiend scrollen tegenwoordig eenvoudig worden toegevoegd met scroll-behavior:
+                smooth;, zonder gebruik te maken van extra bibliotheken. Dit vermindert de hoeveelheid code die
+                bezoekers moeten laden. Ook noemde hij prefers-reduced-motion, waarmee websites rekening kunnen houden
+                met gebruikers die gevoelig zijn voor bewegende effecten en animaties.</p>
+
+
+            <p>De kern van zijn presentatie was dat moderne webstandaarden krachtiger zijn geworden dan veel
+                ontwikkelaars denken. Door slimmer gebruik te maken van HTML en CSS kan in veel situaties de
+                afhankelijkheid van JavaScript aanzienlijk worden verminderd, wat resulteert in eenvoudigere, snellere
+                en beter toegankelijke websites.</p>
+
+
+            <a href="https://kilianvalkhof.com">kilianvalkhof.com</a>
+        </div>
+    </dialog>
+
+    <!-- Peter Paul Koch -->
+    <dialog id="peterpaulkoch" aria-labelledby="peterpaulkoch-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="peterpaulkoch-title">Peter Paul Koch</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Peter Paul Koch</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>De presentatie van Peter-Paul Koch draaide om de evolutie van webbrowsers en de manier waarop zij
+                webpagina's verwerken. Aan het begin van zijn verhaal stelde hij de vraag wat een browser nu eigenlijk
+                is. Vervolgens lichtte hij de verschillende onderdelen toe waaruit een browser bestaat, waaronder HTML-
+                en CSS-parsers, de DOM, een JavaScript-engine en de rendering engine. Vooral die laatste component is
+                van groot belang, omdat deze verantwoordelijk is voor het omzetten van code naar de uiteindelijke
+                visuele weergave op het scherm.</p>
+
+            <p>Verder besprak hij hoe groot de verschillen tussen browsers vroeger waren. In de beginjaren beschikte
+                vrijwel iedere browser over een eigen JavaScript-engine en werden webstandaarden op uiteenlopende
+                manieren geïnterpreteerd. Tegenwoordig maken veel browsers gebruik van dezelfde rendering engines,
+                waardoor websites op verschillende platforms veel consistenter functioneren. Dit heeft de ontwikkeling
+                van websites aanzienlijk eenvoudiger gemaakt, omdat ontwikkelaars minder rekening hoeven te houden met
+                browser-specifieke afwijkingen.</p>
+
+            <p>Een ander belangrijk thema was backward compatibility. Browsers blijven oude functionaliteiten
+                ondersteunen, zelfs wanneer deze technisch verouderd zijn of niet volledig volgens moderne standaarden
+                werken. Dankzij deze aanpak blijven websites die jaren geleden zijn gebouwd nog steeds bruikbaar in
+                actuele browsers. Volgens Peter-Paul zorgt dit er echter ook voor dat browsers een van de lastigste
+                ontwikkelomgevingen ter wereld vormen, omdat nieuwe technologieën voortdurend compatibel moeten blijven
+                met bestaande websites.</p>
+
+
+            <p>Ook prestaties en laadsnelheid kwamen uitgebreid aan bod. Hij legde uit wat render blocking inhoudt en
+                waarom het verstandig is om JavaScript-bestanden met attributen zoals defer of async te laden. Hierdoor
+                kan een browser eerst de belangrijkste inhoud van een pagina weergeven voordat aanvullende scripts
+                worden uitgevoerd. Dit resulteert in snellere laadtijden en een prettigere ervaring voor bezoekers.</p>
+
+            <p>De lezing gaf een diepgaand inzicht in de technische complexiteit van browsers en maakte duidelijk dat
+                historische keuzes nog altijd een grote invloed hebben op de manier waarop moderne websites worden
+                ontwikkeld en functioneren.</p>
+
+        </div>
+    </dialog>
+
+    <!-- Nils Binder -->
+    <dialog id="nilsbinder" aria-labelledby="nilsbinder-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="nilsbinder-title">Nils Binder</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Nils Binder</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Tijdens de presentatie van Nils Binder lag de nadruk op de wisselwerking tussen design,
+                gebruikerservaring en frontenddevelopment. Hij vertelde over zijn werkzaamheden bij 9elements, waar
+                disciplines zoals communicatiedesign, productontwikkeling en webdevelopment nauw met elkaar samenwerken.
+                Volgens hem leidt deze geïntegreerde aanpak tot digitale producten die zowel technisch betrouwbaar als
+                visueel aantrekkelijk zijn.</p>
+
+            <p>Een groot deel van de lezing ging over zijn ervaringen als UX-designer, waaronder projecten voor de app
+                van voetbalclub Schalke 04. Daarbij kreeg hij te maken met het ontwerpen van uiteenlopende schermen,
+                gebruikersstromen en verschillende interface-statussen. Wat vooral opviel, was zijn manier van werken:
+                innovatieve ontwerpen combineren met oplossingen die niet alleen gebruiksvriendelijk zijn, maar ook
+                efficiënt presteren.</p>
+
+            <p>Daarnaast besprak hij de veranderingen binnen het ontwerpproces van websites. Waar ontwerpers vroeger
+                voornamelijk gebruikmaakten van Photoshop, is Figma tegenwoordig uitgegroeid tot de standaard binnen de
+                industrie. Dit maakt het eenvoudiger om ontwerpen te vertalen naar werkende interfaces en om het
+                eindresultaat te vergelijken met de oorspronkelijke ontwerpen. Tegelijkertijd merkte hij op dat deze
+                standaardisering ook een keerzijde heeft, omdat veel websites steeds meer op elkaar zijn gaan lijken
+                door het hergebruik van dezelfde componenten, patronen en lay-outs.</p>
+
+            <p>De belangrijkste boodschap van zijn lezing was dat creativiteit, gebruiksvriendelijkheid en prestaties
+                elkaar niet hoeven uit te sluiten. Door bewust gebruik te maken van moderne webtechnieken kunnen
+                ontwikkelaars en ontwerpers innovatieve ervaringen creëren zonder concessies te doen aan snelheid of
+                kwaliteit.</p>
+
+        </div>
+    </dialog>
+
+    <!-- Sanne 't Hooft -->
+    <dialog id="sannethooft" aria-labelledby="sannethooft-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="sannethooft-title">Sanne 't Hooft</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Sanne 't Hooft</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Sanne was dit keer een invaller voor een andere spreker die jammer genoeg niet kon komen. Sanne had het
+                over In plaats van zich te richten op conventionele websites en bekende ontwerppatronen, deelde hij
+                verschillende persoonlijke projecten waarin experimenteren met visuele vormgeving, interactie en
+                kleurgebruik een belangrijke rol speelde. Hierdoor werd duidelijk hoeveel creatieve mogelijkheden het
+                web biedt wanneer je buiten de gebruikelijke kaders durft te denken.</p>
+
+            <p>Veel van de projecten die hij presenteerde hadden een speels en artistiek karakter, maar waren
+                tegelijkertijd technisch doordacht opgebouwd. Vooral de voorbeelden waarin kleur een centrale rol
+                speelde, vond ik interessant. Deze projecten maakten goed zichtbaar hoe kleurgebruik niet alleen de
+                uitstraling van een website bepaalt, maar ook invloed heeft op de beleving en ervaring van bezoekers.
+                Zijn werk liet zien hoe designkeuzes en technische implementaties samen kunnen leiden tot unieke
+                digitale ervaringen.</p>
+
+            <p>Daarnaast viel op dat hij een andere benadering van webdesign heeft dan veel ontwerpers en ontwikkelaars.
+                Waar moderne websites vaak gebruikmaken van vergelijkbare layouts, componenten en stijlen, zoekt hij
+                juist naar onverwachte concepten en originele oplossingen. Door bestaande technieken op een vernieuwende
+                manier toe te passen, creëert hij websites die een eigen identiteit hebben en zich onderscheiden van de
+                massa.</p>
+
+            <p>De presentatie liet me zien dat het belangrijk is dat je veel verschillende dingen kan doen met css en
+                dat je soms anders naar bepaalde dingen moet kijken.</p>
+        </div>
+    </dialog>
+
+    <!-- Robbert Broersma + Yolijn van der Kolk -->
+    <dialog id="robbertenyolijn" aria-labelledby="robbertenyolijn-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="robbertenyolijn-title">Robbert Broersma + Yolijn van der Kolk</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Robbert Broersma + Yolijn van der Kolk</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Tijdens de presentatie van Robbert en Yolijnstond het ontwerpen van gebruiksvriendelijke formulieren
+                centraal. Hij maakte duidelijk dat een effectief formulier uit veel meer bestaat dan alleen een
+                verzameling invoervelden. Het volledige proces moet overzichtelijk, begrijpelijk en toegankelijk zijn,
+                zodat gebruikers zonder onnodige obstakels hun gegevens kunnen invoeren. Volgens hem begint een goed
+                formulier daarom altijd met een heldere introductie waarin wordt uitgelegd wat het doel is en wat de
+                gebruiker kan verwachten.</p>
+
+            <p>De belangrijkste boodschap die ik uit deze lezing meenam, is dat formulieren altijd ontworpen moeten
+                worden
+                vanuit het perspectief van de gebruiker. Door drempels weg te nemen, processen te vereenvoudigen en
+                duidelijkheid te bieden, ontstaat een prettige gebruikerservaring. Hoe minder moeite en frustratie een
+                gebruiker ervaart tijdens het invullen, hoe succesvoller en effectiever een formulier uiteindelijk zal
+                zijn.</p>
+        </div>
+    </dialog>
+
+    <!-- Rosa -->
+    <dialog id="rosa" aria-labelledby="rosa-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="rosa-title">Rosa</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Rosa</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Tijdens de lezing van Rosa Schuurman ging het over hackers, maar niet op de stereotype manier uit films.
+                Ze gebruikte het woord "hackers" juist voor mensen die technologie creatief gebruiken, aanpassen,
+                repareren en hergebruiken. De talk draaide vooral om de vraag hoe we minder afhankelijk kunnen worden
+                van grote technologiebedrijven en meer controle kunnen krijgen over onze eigen digitale omgeving.</p>
+
+            <p>Ook heeft ze verteld om te kijken naar alternatieve in de zin van databases. Ze heeft een eigen database
+                opgesteld en ze zei dat het ook meer secure is dan eentje nemen bij een grote tech bedrijf.</p>
+        </div>
+    </dialog>
+
+    <!-- Johann Huijkman -->
+    <dialog id="johannhuijkman" aria-labelledby="johannhuijkman-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="johannhuijkman-title">Johann Huijkman</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Johann Huijkman</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Tijdens de lezing van Johan Huijkman stond toegankelijkheid van websites en digitale producten centraal,
+                met een sterke focus op de praktijkervaring van gebruikers met een beperking. Hij liet het publiek onder
+                andere luisteren naar een screenreader die een website op hoge snelheid voorlas. Hierdoor werd duidelijk
+                hoe een webpagina er totaal anders uitziet wanneer je deze niet visueel waarneemt, maar via audio moet
+                navigeren.</p>
+
+            <p>Een belangrijk punt was het gebruik van alternatieve teksten bij afbeeldingen. Niet iedere
+                afbeelding hoeft een beschrijvende alt-tekst te hebben; decoratieve afbeeldingen kunnen beter een lege
+                alt-attribuutwaarde krijgen, zodat ze genegeerd worden door screenreaders. Ook benadrukte hij dat
+                ontwikkelaars geen aannames mogen doen over het gebruik van een website. Het voorbeeld “Waarom zou een
+                blind persoon een motorsite bezoeken?” illustreerde dat je nooit kunt bepalen wie je gebruikers zijn en
+                met welk doel zij een site bezoeken.</p>
+
+            <p>De lezing werd verder versterkt door persoonlijke verhalen en video’s van mensen met verschillende
+                beperkingen. Zo vertelde Martijn over het belang van schaalbaarheid en voldoende contrast, terwijl
+                Naduah uitlegde dat drukke visuele interfaces fysieke klachten zoals migraine kunnen veroorzaken. Guido
+                deelde juist zijn ervaringen met het omgaan met overweldigende visuele en auditieve prikkels. Deze
+                voorbeelden maakten duidelijk dat toegankelijkheid veel breder is dan alleen visuele beperkingen.</p>
+        </div>
+    </dialog>
+
+    <!-- The Web You Want pt.1 -->
+    <dialog id="webpt1" aria-labelledby="webpt1-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="webpt1-title">The Web You Want pt.1</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>The Web You Want pt.1</h1>
+            <p>Aantekeningen over de presentatie van Marleen Stikker</p>
+            <h2>Belangrijkste punten</h2>
+            <p>Marleen Stikker sprak over de gevaren van Big Tech en hoe wij als consument kunnen weg gaan bij zulke
+                bedrijven. Big tech is heel groot en zijn de monopolies van onze digitale wereld. Marleen heeft
+                verschillende alternative besprokken en benadrukt dat het nooit te laat is om de stap te nemen om weg te
+                gaan.</p>
+            <a href="https://kilianvalkhof.com">kilianvalkhof.com</a>
+        </div>
+    </dialog>
+
+    <!-- Hans de Zwart -->
+    <dialog id="hansdezwart" aria-labelledby="hansdezwart-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="hansdezwart-title">Hans de Zwart</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Hans de Zwart</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Hans de Zwart had het over privacy en hoe we als samenleving kunnen omgaan met de uitdagingen van de
+                digitale wereld. Hij noemde 3 typen privacy: Privacy als individueel recht, met rust gelaten worden. Als
+                sociaal recht, in elke context iemand anders kunnen zijn. En als democratische noodzaak, de ruimte om je
+                mening autonoom te vormen, zonder dat iemand meekijkt. </p>
+
+            <p>We speelde ook een spel waar we in een lijn moesten staan van hoe anoniem we onzelf voelen. Dit was een
+                leuke opdracht omdat dit liet zien dat mensen niet echt het verschil wisten van niks te verbergen hebben
+                en weten wat je recht is van privacy. </p>
+
+        </div>
+    </dialog>
+
+    <!-- Q42 -->
+    <dialog id="q42" aria-labelledby="q42-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="q42-title">Q42</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Q42</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>De sessie van Marvin Sernee, werkzaam bij Q42, draaide om design systems en vooral om de praktische
+                realiteit van het implementeren ervan binnen bestaande organisaties. In plaats van het onderwerp
+                theoretisch
+                te benaderen, liet hij zien wat er nodig is om een design system daadwerkelijk te laten landen in teams
+                die
+                al jaren op hun eigen manier werken, inclusief de weerstand, gewoontes en technische erfenissen (legacy)
+                die
+                daarbij komen kijken.</p>
+
+            <p>Volgens hem start ieder traject met een grondige analysefase. Daarbij worden vragen gesteld als: waarom
+                functioneert de huidige situatie niet optimaal, waar wil de organisatie naartoe, wat is de huidige staat
+                van
+                het design- en ontwikkelproces, en welke stappen zijn nodig om die kloof te overbruggen? Hoewel deze
+                vragen
+                eenvoudig lijken, vormen ze in de praktijk juist de basis voor het succes van het hele traject.</p>
+
+            <p>Vanuit die inzichten wordt stap voor stap een design language opgebouwd, gevolgd door een gestructureerde
+                Figma-omgeving en een schaalbaar design system. Uiteindelijk wordt dit alles vertaald naar een
+                duidelijke
+                roadmap, zodat de implementatie gefaseerd en beheersbaar kan verlopen binnen de organisatie.</p>
+
+        </div>
+    </dialog>
+
+    <!-- De Voorhoede -->
+    <dialog id="voorhoede" aria-labelledby="voorhoede-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="voorhoede-title">De Voorhoede</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>De Voorhoede</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>De sessie van De Voorhoede werd verzorgd door drie sprekers: Marleen, Peter en Bas, die ieder een eigen
+                invalshoek lieten zien binnen het vakgebied van frontend development en digitale productontwikkeling.
+                Juist de combinatie van hun verschillende perspectieven zorgde voor een samenhangend en veelzijdig beeld
+                van het werkveld.</p>
+
+            <p>Marleen werkt als front-end developer met een headless CMS (DatoCMS), waarbij zij zich vooral bezighoudt
+                met de frontend en technische CMS-oplossingen zoals plugins en custom styling. Haar werk draait om het
+                bouwen van stabiele interfaces, waarbij zelfs simpele CSS-technieken creatief ingezet kunnen worden.</p>
+
+            <p> Peter focust op toegankelijkheid en het NL Design System. Hij legt uit hoe design tokens helpen om CSS
+                gestructureerd en onderhoudbaar te maken. Toegankelijkheid zoals toetsenbordnavigatie en
+                screenreader-ondersteuning moet volgens hem vanaf het begin worden meegenomen.</p>
+
+            <p> Bas werkt met offline-first applicaties en benadrukt dat software al vanaf de start moet functioneren
+                zonder internet. Hij laat zien dat je hier vroeg in het ontwerp rekening mee moet houden, omdat
+                requirements tijdens projecten vaak veranderen.</p>
+        </div>
+    </dialog>
+
+    <!-- The Web You Want pt.2 -->
+    <dialog id="webpt2" aria-labelledby="webpt2-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="webpt2-title">The Web You Want pt.2</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>The Web You Want pt.2</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Leonie Watson gaf een interessante presentatie over hoe zij AI gebruikte in haar dagelijkse leven. Leonie
+                is blind en ze gebruikt dus vaak AI om goed door de web te kunnen. Ze vind dat bedrijven beter hun best
+                moeten doen met producten labelen zodat zij juist niet AI hoeft te gebruiken. Ze heeft ook verteld hoe
+                goed AI is met het vertellen in detail wat ze probeert te zien. Ze kan makkelijker shoppen en andere
+                dingen doen.</p>
+        </div>
+    </dialog>
+
+    <!-- Sprint 0 -->
+    <dialog id="sprint0" aria-labelledby="sprint0-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="sprint0-title">Sprint 0</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Sprint 0</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Ik heb geleerd dat het belangrijk is om eerst je HTML-structuur goed op te zetten voordat je begint met
+                CSS. Ik ben begonnen met het maken van een website, het maken van schetsen en het opzetten van een
+                GitHub repository. Ook heb ik feedback gebruikt om mijn werkwijze aan te passen.</p>
+
+            <p>Ik heb kennisgemaakt met API’s tijdens workshops en geleerd hoe data wordt verstuurd en opgehaald. Daarna
+                heb ik dit toegepast in mijn eigen project. Ik heb ook mijn eerste styling toegevoegd, waaronder een zon
+                voor light/dark mode. Tijdens het bouwen liep ik tegen problemen aan zoals scrollproblemen en margins,
+                die ik heb opgelost met overflow:hidden en margin:0.</p>
+
+            <p>Ik heb geleerd hoe light en dark mode technisch werken en hoe je een website responsive maakt met
+                viewport units zoals vw en vh. Ook heb ik geleerd hoe SVG’s gebruikt kunnen worden als interactieve
+                knoppen en ben ik begonnen met het verwerken daarvan in mijn website.</p>
+
+            <p>Door een expo heb ik andere projecten bekeken en nieuwe inspiratie opgedaan. Ik heb mijn eigen website
+                verder verbeterd door SVG’s te positioneren en ben begonnen met het plannen van data die ik uit een API
+                wil halen, zoals een avatar en naam.</p>
+
+            <p>Ik heb geleerd hoe ik API-data concreet kan gebruiken in mijn website en hoe ik SVG’s beter kan inzetten
+                als interface-elementen. Daarnaast heb ik meer inzicht gekregen in positionering en het gebruik van
+                CSS-eenheden zoals clamp, al vind ik dit nog lastig.</p>
+
+            <p>In deze eerste week heb ik de basis van mijn website opgebouwd, waaronder de layout, visuele elementen
+                zoals een zon en heuvel, en interactieve SVG’s. Ik heb vooral geleerd hoe belangrijk structuur,
+                iteratief bouwen en het oplossen van kleine CSS-problemen is voor het eindresultaat.</p>
+
+            <a href="https://github.com/Haddoun1/Minor-WDD-Sprint0" target="_blank"
+                rel="noopener noreferrer">Repository</a>
+        </div>
+    </dialog>
+
+    <!-- Browser Tech -->
+    <dialog id="bt" aria-labelledby="browser-tech-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="browser-tech-title">Browser Tech</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Browser Tech</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Ik heb geleerd dat het belangrijk is om eerst goed te begrijpen hoe een formulier is opgebouwd voordat je
+                begint met ontwerpen of stylen. Ik ben begonnen met het analyseren van de content, zodat ik het logisch
+                kan structureren en toegankelijk kan maken voor bijvoorbeeld screenreaders. Ook heb ik geleerd om te
+                kijken naar toelichtingen en voorbeelden om beter te begrijpen hoe de content bedoeld is.</p>
+
+            <p>Ik heb tijdens dit project veel gewerkt met HTML en CSS en ben gestart met het bouwen en stylen van een
+                formulier in de NS-huisstijl. Daarbij heb ik geleerd hoe belangrijk het is om eerst de structuur goed
+                neer te zetten voordat je gaat stylen. Ik ben ook tegen problemen aangelopen in mijn CSS, zoals
+                onlogische layouts en validatiefouten, die ik heb opgelost door mijn code opnieuw te structureren met
+                fieldsets en betere indeling.</p>
+
+            <p>Ik heb geleerd hoe patterns werken binnen formulieren en hoe je deze kunt gebruiken om gebruikers beter
+                door een formulier te leiden. Ik ben verschillende manieren gaan onderzoeken om content te verwerken,
+                zoals accordion-achtige interacties en het slim groeperen van informatie. Ook heb ik geleerd dat het
+                vergelijken van andere ontwerpen helpt om betere keuzes te maken in je eigen werk.</p>
+
+            <p>Ik heb gewerkt met toegankelijkheid en validatie en geleerd hoe belangrijk het is om rekening te houden
+                met gebruikerservaring. Daarbij heb ik mijn formulier stap voor stap verbeterd door feedback te
+                verwerken, zoals het verminderen van cognitieve load en het duidelijker maken van de structuur. Ook heb
+                ik geleerd dat het stellen van vragen aan docenten en experts vaak sneller tot betere oplossingen leidt.
+            </p>
+
+            <p>Ik heb geleerd hoe belangrijk consistente styling en duidelijke structuur zijn voor een goed werkend
+                formulier. Tijdens het project heb ik mijn CSS verbeterd door variabelen beter te benoemen en
+                layoutproblemen op te lossen met technieken zoals positionering en responsive units. Ook heb ik
+                geëxperimenteerd met validatie en custom feedback om het formulier gebruiksvriendelijker te maken.</p>
+
+            <p>In de laatste fase heb ik mijn ontwerp verfijnd door het toepassen van feedback, zoals het verbeteren van
+                de leesbaarheid, het verminderen van cognitieve belasting en het optimaliseren van de flow voor de
+                gebruiker. Ik heb mijn formulier uiteindelijk consistenter gemaakt en beter afgestemd op de
+                NS-huisstijl, waarbij ik vooral heb geleerd hoe belangrijk iteratief verbeteren is in een ontwerp- en
+                ontwikkelproces.</p>
+            <a href="https://github.com/Haddoun1/Browser-tech" target="_blank" rel="noopener noreferrer">Repository</a>
+        </div>
+    </dialog>
+
+    <!-- CSS to the Rescue -->
+    <dialog id="css" aria-labelledby="css-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="css-title">CSS to the Rescue</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>CSS to the Rescue</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Ik heb geleerd hoe ik een volledig concept kan uitwerken in CSS door te beginnen met inspiratie en het
+                vertalen daarvan naar een werkend ontwerp. Ik ben gestart met het bedenken van een radio-interface en
+                heb verschillende ideeën uitgeprobeerd, zoals animaties die muziek moeten voorstellen. Daarbij heb ik
+                geleerd dat het belangrijk is om eerst een duidelijke basisstructuur te maken voordat je begint met
+                styling en animaties.</p>
+
+            <p>Ik heb veel gewerkt met layouttechnieken zoals CSS Grid en later ook responsive technieken zoals clamp.
+                Ik heb geleerd hoe Grid helpt om een overzichtelijke structuur te maken en hoe clamp voorkomt dat
+                elementen kapot gaan op verschillende schermgroottes. Ook heb ik geleerd dat responsive design vaak pas
+                echt goed werkt als je het stap voor stap test en aanpast.</p>
+
+            <p>Ik heb geleerd hoe CSS-animaties werken met keyframes en hoe je deze kunt gebruiken om een interface
+                levendiger te maken. Ik heb animaties toegevoegd aan mijn radio zodat het lijkt alsof er muziek
+                afspeelt, en ik heb geleerd hoe transform-origin belangrijk is om animaties op de juiste plek te laten
+                bewegen. Ook heb ik pseudo-elementen zoals ::before en ::after gebruikt om extra visuele effecten toe te
+                voegen zonder extra HTML.</p>
+
+            <p>Ik heb gewerkt met interactie in CSS door gebruik te maken van pseudo-classes zoals :has en input states.
+                Hierdoor kon ik knoppen en elementen laten reageren op user input zonder JavaScript. Ik heb ook geleerd
+                hoe transitions en animaties samen een betere gebruikerservaring kunnen maken en hoe ik elementen kan
+                koppelen aan elkaar via CSS.</p>
+
+            <p>Ik heb problemen opgelost die ik tegenkwam tijdens het bouwen, zoals foutieve paths bij custom fonts en
+                responsiveness die kapot ging door nieuwe elementen. Door hulp te vragen en te debuggen met anderen heb
+                ik geleerd hoe belangrijk het is om samen te werken en niet vast te blijven hangen in kleine fouten.</p>
+
+            <p>In de laatste fase heb ik feedback verwerkt door mijn ontwerp realistischer en consistenter te maken. Ik
+                heb themes in de radio geïntegreerd, gradients verbeterd en extra detail toegevoegd aan mijn ontwerp.
+                Ook heb ik geëxperimenteerd met container queries en style queries om mijn interface nog dynamischer te
+                maken. Uiteindelijk heb ik geleerd dat CSS niet alleen styling is, maar een volledige manier is om
+                interactieve ervaringen te bouwen.</p>
+            <a href="https://github.com/Haddoun1/CSS" target="_blank" rel="noopener noreferrer">Repository</a>
+        </div>
+    </dialog>
+
+    <!-- Hackathon -->
+
+    <dialog id="hackathon" aria-labelledby="hackathon-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="hackathon-title">Hackathon</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Hackathon</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>We hebben een opdracht gekregen om een website van SRON te verbeteren die toelichting geeft over de
+                Nebula Explorer.</p>
+
+            <p>Ik heb de timeline gemaakt die alle gebeurtenissen en achievements weergeeft. Ik heb hulp gekregen van
+                Sanne met het maken van een sterrenbeeld die connect met elkaar en een mooie layout geeft met
+                verschillend informatie.</p>
+
+            <p>Dit is ook de eerste team opdracht van de minor en ik vond het een leuke ervaring om samen in een team te
+                werken met verschillende mensen. Ik heb ook nog veel geleerd over github en hoe commits werken. Ook heb
+                ik geleerd hoe je werkt met branches.</p>
+            <a href="https://github.com/OceanGonen/nebula2" target="_blank" rel="noopener noreferrer">Repository</a>
+        </div>
+    </dialog>
+
+    <!-- Human Centered Design -->
+
+    <dialog id="hcd" aria-labelledby="hcd-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="hcd-title">Human Centered Design</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Human Centered Design</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Ik heb geleerd hoe belangrijk het is om te starten met onderzoek en het begrijpen van de gebruiker
+                voordat je een oplossing gaat ontwerpen. Ik ben begonnen met het analyseren van de opdracht en het
+                voorbereiden van vragen voor gesprekken met Roger, die maculadegeneratie heeft. Hierdoor leerde ik dat
+                goede voorbereiding helpt om gerichter feedback op te halen.</p>
+
+            <p>Ik heb meerdere prototypes gemaakt en deze steeds aangepast op basis van tests met Roger. Tijdens deze
+                iteraties ontdekte ik dat mijn aannames vaak niet klopten, bijvoorbeeld over hoe zijn zicht werkt.
+                Hierdoor heb ik geleerd dat testen met echte gebruikers essentieel is om fouten in je ontwerp te
+                ontdekken en te verbeteren.</p>
+
+            <p>Ik heb geleerd hoe belangrijk toegankelijkheid is, vooral het werken met screenreaders. Ik heb problemen
+                opgelost zoals verkeerde uitspraak van tekst, onlogische interacties en onduidelijke knoppen. Ook heb ik
+                geleerd hoe ARIA-labels, semantische HTML en juiste structuur invloed hebben op hoe goed een
+                screenreader werkt.</p>
+
+            <p>Ik heb gewerkt aan het verbeteren van de gebruikerservaring door contrast, tekstgrootte en navigatie te
+                optimaliseren. Daarnaast heb ik interactieve onderdelen aangepast zodat ze beter werken met
+                toetsenbordnavigatie en screenreaders. Ik heb geleerd dat kleine technische keuzes grote invloed hebben
+                op toegankelijkheid.</p>
+
+            <p>Ik heb het iteratieve ontwerpproces beter leren begrijpen door steeds opnieuw te testen, feedback te
+                verzamelen en mijn prototype te verbeteren. Ook heb ik geleerd hoe belangrijk het is om niet te sturen
+                tijdens tests, maar juist te observeren en vragen te stellen om echte inzichten te krijgen.</p>
+
+            <p>In de laatste fase heb ik de principes van exclusive design toegepast, zoals study situation, ignore
+                conventions en add nonsense. Hierdoor heb ik geleerd dat ontwerpen voor een specifieke gebruiker
+                betekent dat je soms conventies moet loslaten en volledig moet focussen op hun situatie in plaats van
+                standaard oplossingen.</p>
+            <a href="https://github.com/Haddoun1/Human-Centered-Design" target="_blank"
+                rel="noopener noreferrer">Repository</a>
+        </div>
+    </dialog>
+
+    <!-- API -->
+
+    <dialog id="api" aria-labelledby="api-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="api-title">API</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>API</h1>
+            <h2>Belangrijkste punten</h2>
+            <p>Ik heb geleerd hoe ik een idee kan ontwikkelen en itereren op basis van feedback. Ik ben begonnen met een
+                anime-concept, maar heb dit later aangepast naar een schaakwebsite na feedback van medestudenten en
+                docenten. Hierdoor heb ik geleerd dat een goed projectidee vaak ontstaat door meerdere keren te testen
+                en bij te sturen in plaats van direct een eindidee te hebben.</p>
+
+            <p>Ik heb onderzoek gedaan naar verschillende API’s en geleerd hoe je meerdere API’s kunt combineren om één
+                applicatie te bouwen. Ik heb onder andere gewerkt met de Chess.com API voor gebruikersdata en games, en
+                nagedacht over aanvullende tools zoals analyse- en statistiekfunctionaliteiten. Ook heb ik geleerd dat
+                niet elke API die “makkelijk lijkt” ook geschikt is voor een sterke eindoplossing.</p>
+
+            <p>Ik heb geleerd hoe belangrijk het is om mijn frontend structuur goed op te zetten voordat ik
+                functionaliteit toevoeg. Ik ben begonnen met het bouwen van een indexpagina en heb gewerkt met data die
+                ik ophaalde uit de API. Daarbij ben ik tegen problemen aangelopen met view transitions en routing,
+                waardoor ik beter ben gaan begrijpen hoe Astro en client routing werken.</p>
+
+            <p>Ik heb gewerkt aan het structureren van mijn project met layouts en componenten. Hierdoor heb ik geleerd
+                hoe je een grotere webapp beter kunt organiseren. Ik ben ook tegen problemen aangelopen bij het maken
+                van herbruikbare onderdelen zoals een header, wat me liet zien dat componenten niet altijd direct goed
+                werken zonder goede structuur.</p>
+
+            <p>Ik heb geleerd hoe server-side en client-side data fetching verschillen en waarom het belangrijk is om
+                API calls zoveel mogelijk server-side uit te voeren voor betere performance. Ook heb ik feedback
+                verwerkt door mijn code te verbeteren en onnodige TypeScript of AI-gegenereerde code te verwijderen
+                zodat ik mijn project beter begrijp.</p>
+
+            <p>In de laatste fase heb ik mijn project gedeployed met Render en geleerd hoe deployment werkt buiten
+                GitHub Pages. Ik heb problemen opgelost met Node.js installaties en terminalgebruik, wat mijn begrip van
+                development tooling heeft verbeterd. Uiteindelijk heb ik geleerd dat debugging en technische problemen
+                een belangrijk onderdeel zijn van het ontwikkelproces.</p>
+            <a href="https://github.com/Haddoun1/WDD-API" target="_blank" rel="noopener noreferrer">Repository</a>
+        </div>
+    </dialog>
+
+    <!-- Meesterproef -->
+    <dialog id="meesterproef" aria-labelledby="meesterproef-title">
+        <div class="dialog-header">
+            <div class="dialog-header-controls">
+                <span class="dialog-title-icon" aria-hidden="true">📄</span>
+                <p class="dialog-title" id="meesterproef-title">Meesterproef</p>
+            </div>
+            <form method="dialog">
+                <button class="close-button" aria-label="Sluit venster">✕</button>
+            </form>
+        </div>
+        <div class="dialog-body">
+            <h1>Meesterproef</h1>
+            <h2>Reflectie</h2>
+            <p>Ik heb de meesterproef ervaren als het meest waardevolle en leukste onderdeel van de hele minor. In deze
+                periode kwam alles samen wat ik in eerdere vakken heb geleerd, zoals HTML, CSS, API’s, UX-design,
+                toegankelijkheid en het werken met data. Daarnaast hebben we ook nieuwe technieken geleerd, zoals het
+                werken met een echte opdrachtgever, iteratief ontwerpen en het verwerken van feedback in een
+                professioneel ontwikkelproces.</p>
+
+            <p>In de product biografie beschrijf ik hoe we als team in vijf weken hebben gewerkt aan het verbeteren van
+                een bestaand prototype van Mensenkenners en (ink). Het doel van dit project was om een online cursus
+                voor ambtenaren te verbeteren, zodat gebruikers meer betrokken blijven en de cursus daadwerkelijk
+                afmaken. Dit gaf het project meteen een realistische en serieuze context, omdat het product ook echt
+                gebruikt kan worden door de opdrachtgever.</p>
+
+            <p>Ik vond het erg leuk om samen te werken met een echte opdrachtgever en stakeholders. We kregen feedback
+                van onder andere de gemeente en betrokken medewerkers, waardoor we onze keuzes echt moesten onderbouwen
+                en verbeteren. Dit maakte het proces veel leerzamer dan een normale schoolopdracht, omdat je werkt met
+                echte belangen en echte gebruikers.</p>
+
+            <p>Tijdens het project hebben we gewerkt met een duidelijke structuur: briefing, debrief, prototypes, user
+                tests en wekelijkse feedbackmomenten. In de product biografie laat ik zien hoe ik heb bijgedragen aan
+                het vertalen van JSON-data naar een werkende interface, het verbeteren van de UX-flow, en het toepassen
+                van toegankelijkheidsprincipes. Ook heb ik gewerkt aan componenten, navigatie, contentstructuur en het
+                verbeteren van de gebruikersflow.</p>
+
+            <p>We hebben het product stap voor stap verbeterd door middel van testen met gebruikers, waarbij we steeds
+                nieuwe inzichten kregen. Denk aan het verbeteren van onboarding, het verduidelijken van vragen, het
+                verbeteren van toegankelijkheid en het verminderen van cognitieve belasting. Deze iteraties stonden
+                centraal in het project en zijn uitgebreid beschreven in mijn product biografie.</p>
+
+            <p>Ik ben erg tevreden met het eindresultaat dat we hebben opgeleverd. Het product voelt professioneel,
+                logisch opgebouwd en duidelijk verbeterd ten opzichte van het originele prototype. We hebben een werkend
+                prototype gemaakt dat de opdrachtgever kan gebruiken als inspiratie en verder kan ontwikkelen.</p>
+
+            <p>Al met al was de meesterproef voor mij het sterkste onderdeel van de minor. Het was niet alleen het
+                moment waarop alle eerdere vakken samenkwamen, maar ook het project waarin ik het meest heb geleerd over
+                samenwerken, ontwerpen voor echte gebruikers en werken in een realistische ontwikkelomgeving. Ik ben
+                blij met wat we als team hebben bereikt en trots op het eindproduct dat we hebben opgeleverd.</p>
+            <a href="https://docs.google.com/document/d/1Yv5kIa5X8R8_1g2oqiPqAyMGYcYk0R03nq6xxtygJ60/edit?usp=sharing"
+                target="_blank" rel="noopener noreferrer">Product Biografie</a>
+            <a href="https://github.com/Haddoun1/vlekkeloos-meesterproef" target="_blank"
+                rel="noopener noreferrer">Repository</a>
+        </div>
+    </dialog>
+
+</body>
+
+</html>

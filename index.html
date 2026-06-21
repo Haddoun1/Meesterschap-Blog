@@ -1,48 +1,69 @@
 <!DOCTYPE html>
 <html lang="nl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meesterschap Blog</title>
+    <link rel="stylesheet" href="stylesheets/styles.css">
+    <script src="/scripts/main.js" defer></script>
 </head>
+
 <body>
+
     <header>
-       <h1>Mijn Blog</h1>
+        <h1>Mijn Blog</h1>
+        <button class="darkmode-toggle" id="darkmode-toggle" aria-label="Schakel donkere modus" aria-pressed="false">
+            <span class="darkmode-icon">🌙</span>
+            <span class="darkmode-track">
+                <span class="darkmode-thumb"></span>
+            </span>
+        </button>
     </header>
+
     <main>
-         <h2>Welkom op mijn blog!</h2>
-        <article>
-            <h3>Mijn leerdoelen</h3>
-            <ul>
-                <li>Beter worden in CSS. Denk aan het animeren van verschillende elementen. Kijken wat er allemaal mogelijk is en hoe ik mijn verbeelding zo best mogelijk kan realiseren.</li>
-                <li>Beter worden in JavaScript. Ik vind API's heel interessant, ik wil beter kunnen omgaan met verschillende data die beschikbaar is en kijken hoe ik deze data optimaal kan gebruiken.</li>
-                <li>Het bouwen van meer toegankelijke websites. Ik wil graag leren hoe ik websites zo toegankelijk mogelijk kan maken zodat iedereen je website kan bezoeken en hopelijk gebruiken.</li>
-            </ul>
-        </article>
-
-        <article>
-        <h3>Over mij</h3>
-        <p>Mijn naam is Naoufal Haddouzi. Ik ben 22 jaar oud en woon in Amsterdam. Ik houd van tekenen en het maken van mooite dingen.</p>
-        </article>
-
-           <article>
-        <h3>Weekly Nerds</h3>
-        <h4>Nils Binder</h4>
-        <p></p>
-        <h4>Peter-Paul Koch</h4>
-        <p></p>
-        <h4>Killian </h4>
-        <p></p>
-        <h4></h4>
-        <p></p>
-        <h4></h4>
-        <p></p>
-        <h4></h4>
-        <p></p>
-        <h4></h4>
-        <p></p>
-        </article>
+        <button class="head" id="open-about" aria-haspopup="dialog" aria-label="Over mij">
+            <div class="hairline">
+                <div class="curl-1"></div>
+            </div>
+            <div class="eyebrow-right"></div>
+            <div class="eyebrow-left"></div>
+            <div class="eye-right">
+                <div class="eye-pupil-right"></div>
+            </div>
+            <div class="eye-left">
+                <div class="eye-pupil-left"></div>
+            </div>
+            <div class="nose"></div>
+            <div class="ear-right"></div>
+            <div class="ear-left"></div>
+            <div class="jaw"></div>
+        </button>
+        <a href="laptop.html" aria-label="Open laptop">
+            <div class="laptop"></div>
+        </a>
+        <div class="table">
+        </div>
     </main>
-    
+
+
+    <dialog id="about" aria-labelledby="about-title">
+        <button class="close-button" id="about-close" aria-label="Sluit venster">✕</button>
+        <div class="dialog-body">
+            <h1>Naoufal Haddouzi</h1>
+            <p>Ik ben 22 jaar oud en woon in Amsterdam. Ik houd van tekenen en het maken van mooie dingen.</p>
+            <h2>Leerdoelen</h2>
+            <ul>
+                <li>Beter worden in CSS. Denk aan het animeren van verschillende elementen. Kijken wat er allemaal
+                    mogelijk is en hoe ik mijn verbeelding zo best mogelijk kan realiseren.</li>
+                <li>Beter worden in JavaScript. Ik vind API's heel interessant, ik wil beter kunnen omgaan met
+                    verschillende data die beschikbaar is en kijken hoe ik deze data optimaal kan gebruiken.</li>
+                <li>Het bouwen van meer toegankelijke websites. Ik wil graag leren hoe ik websites zo toegankelijk
+                    mogelijk kan maken zodat iedereen je website kan bezoeken en hopelijk gebruiken.</li>
+            </ul>
+        </div>
+    </dialog>
+
 </body>
+
 </html>
